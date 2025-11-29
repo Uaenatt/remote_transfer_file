@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(powershell -Command:*)",
+      "Bash(mkdir:*)",
+      "Bash(dir:*)",
+      "Bash(if [ -d \"venv\" ])",
+      "Bash(then rm -rf venv)",
+      "Bash(else echo \"No venv to remove\")",
+      "Bash(fi)",
+      "Bash(venvScriptspython.exe srcmain.py)",
+      "Bash(./venv/Scripts/python.exe:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
